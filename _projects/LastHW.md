@@ -4,8 +4,15 @@ title: "Torque Wrench Design"
 description: "Hand calculations and finite element analysis of an M42 steel torque wrench and a titanium redesign."
 permalink: /projects/LastHW/
 ---
-
-The goal was to design a non-ratcheting, 3/8 in drive torque wrench that deflects at least 1.00 in at 600 in·lbf. I used a 16.0 in lever arm for both designs so I could compare them under the same load. The titanium redesign reached the required deflection, but the drive connection fell short of the required yield and fatigue safety factors.
+<script>
+window.MathJax = {
+  tex: {
+    inlineMath: [['$', '$'], ['\\(', '\\)']],
+    displayMath: [['$$', '$$'], ['\\[', '\\]']]
+  }
+};
+</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
 
 ## 1.
 
