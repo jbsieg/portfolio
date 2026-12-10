@@ -14,11 +14,9 @@ window.MathJax = {
 </script>
 <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
 
-## 1.
+## 1.1
 
-### 1.1
-
-**1.**
+**(a)**
 
 The M42 steel handle had a rectangular cross section, 0.450 in wide in the loading direction and 0.500 in thick. I used the same Young’s modulus as the FEM model, $E = 32.9 \times 10^6$ psi. The force required to produce the rated torque was
 
@@ -46,7 +44,7 @@ $$
 = 0.410\ \mathrm{in}.
 $$
 
-**2.**
+**(b)**
 
 | Baseline result | Hand calculation | FEM |
 |---|---:|---:|
@@ -61,21 +59,19 @@ $$
 
 *Figure 2. The loaded end of the baseline wrench deflected 0.440 in.*
 
-### 1.2
+## 1.2
 
-**1.**
+**(a)**
 
 The FEM peak was 2.16 times the hand-calculated stress. The hand calculation gives the nominal bending stress in a uniform rectangular beam. The FEM captures the local stress concentration where the handle transfers torque into the square drive.
 
-**2.**
+**(b)**
 
 The FEM displacement was 0.030 in greater than the hand calculation, a difference of 7.3%. The hand calculation assumes a perfectly fixed handle root. In the FEM model, the drive and its connection can deform between the handle and the constrained faces.
 
-## 2.
+## 2.1
 
-### 2.1
-
-**1.**
+**(a)**
 
 I used a solid oval handle with a constant cross section, 0.400 in wide in the loading direction and 0.900 in tall. The 0.375 in square drive projected 0.500 in above the crown of the handle. The overall wrench length was 16.4 in.
 
@@ -91,7 +87,7 @@ I used a solid oval handle with a constant cross section, 0.400 in wide in the l
 
 *Figure 5. The square drive measures 0.375 in on each side.*
 
-**2.**
+**(b)**
 
 I selected annealed Ti-6Al-4V because its lower Young’s modulus helps the wrench reach the required deflection within the 16.0 in lever arm. I used the midpoints of the Granta property ranges.
 
@@ -125,7 +121,7 @@ $$
 = 1.08\ \mathrm{in}.
 $$
 
-**3.**
+**(c)**
 
 I applied a 37.5 lbf force in the global X direction to the end face, 16.0 in from the drive axis. This produced 600 in·lbf of torque. I constrained the selected drive faces in all three translation directions to represent engagement with the socket.
 
@@ -137,13 +133,13 @@ I applied a 37.5 lbf force in the global X direction to the end face, 16.0 in fr
 
 *Figure 7. The highlighted drive faces have zero displacement in X, Y, and Z.*
 
-**4.**
+**(d)**
 
 ![Maximum principal stress contour for the titanium wrench]({{ '/assets/images/image(20261210-043529).png' | relative_url }})
 
 *Figure 8. The maximum principal stress was 82.9 ksi near the drive-to-handle junction.*
 
-**5.**
+**(e)**
 
 | Titanium wrench result | Hand calculation | FEM |
 |---|---:|---:|
@@ -160,7 +156,7 @@ The loaded end deflected 1.19 in, exceeding the 1.00 in requirement. The highest
 
 *Figure 10. Equivalent elastic strain peaked at 0.00479 in/in at the drive-to-handle junction.*
 
-For the yield and fatigue checks, I estimated the equivalent stress from the peak equivalent elastic strain in the linear-elastic model:
+For the yield and fatigue checks, I estimated the equivalent stress from the peak equivalent elastic strain in the linear-elastic model.
 
 $$
 \sigma_{\mathrm{eq}} = E\varepsilon_{\mathrm{eq}}
@@ -179,7 +175,7 @@ For fatigue, the torque cycles between +600 and −600 in·lbf, giving zero mean
 
 The redesign met the deflection requirement and passed the approximate fracture check. The drive connection limited the design. I would revise the junction and check the peak stress with a locally refined mesh before accepting the design.
 
-**6.**
+**(f)**
 
 The modeled volume was 0.0027365 ft³, or 4.72867 in³. Using the Granta density and midpoint material price gives
 
@@ -195,20 +191,20 @@ $$
 
 The wrench weighs **0.757 lb** and contains **$8.78 of titanium** before machining and stock losses. The alloy is recyclable and has excellent freshwater corrosion resistance. Granta lists a machining speed of 38.2 surface ft/min.
 
-### 2.2
+## 2.2
 
-**1.**
+**(a)**
 
 I would bevel sharp edges, round the ends, and test a tapered handle for a more comfortable grip. I would redesign the joint so the drive and handle fit together consistently for welding. Making the parts separately could reduce stock waste and machining time across a production run.
 
-**2.**
+**(b)**
 
 I would need more experience with CNC machining and welding to plan production. I would compare supplier lead times, material prices, and costs at different production volumes. I would also assess customer demand, identify applicable tool safety standards, and determine the alloy’s forging temperature if forging were part of the process.
 
-**3.**
+**(c)**
 
 I would start with an engineering library for standards and technical references. At a larger firm, I would consult internal documentation and ask colleagues who have worked on similar problems. Engineering forums can offer a starting point, but I would verify any proposed solution before using it.
 
-**4.**
+**(d)**
 
 Engineering standards change as research and experience reveal new safety concerns. Even in a familiar field, I expect to encounter problems outside my experience. I would follow revisions to the standards I use and regularly work through unfamiliar problems to keep my ability to learn and adapt sharp.
