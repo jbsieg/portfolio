@@ -205,9 +205,3 @@ I would start with an engineering library for standards and technical references
 **4.**
 
 Engineering standards change as research and experience reveal new safety concerns. Even in a familiar field, I expect to encounter problems outside my experience. I would follow revisions to the standards I use and regularly work through unfamiliar problems to keep my ability to learn and adapt sharp.
-
-## References
-
-- Cornell University, MAE 3270. *Fall 2026 Last Homework: Design Project*.
-- Ansys Granta EduPack. *Tool steel, molybdenum alloy, AISI M42 (high speed)*.
-- Ansys Granta EduPack. *Titanium, alpha-beta alloy, Ti-6Al-4V, annealed*.
